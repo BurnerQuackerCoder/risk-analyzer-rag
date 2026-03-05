@@ -1,0 +1,1 @@
+from app.utils.document_processor import extract_text_from_pdf, chunk_text; text = extract_text_from_pdf("data/sample_report.pdf"); chunks = chunk_text(text, "sample_report.pdf"); print(f"Successfully extracted {len(text)} characters and created {len(chunks)} chunks!")
